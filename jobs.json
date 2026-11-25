@@ -7,32 +7,48 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-23T17:47:51.138Z",
+    "date": "2026-11-24T17:21:07.291Z",
     "status": "scraped",
     "tags": [
-      "masuratori electronice",
-      "testare"
+      "măsurători electronice",
+      "testare automată"
     ],
-    "matchPercentage": 90,
-    "reason": "Working student in laborator de testare electronica: analize, diagnosticare si failure analysis, nivel si domeniu ideale."
+    "matchPercentage": 95,
+    "reason": "Poziție de working student în testare electronică, cu analize de laborator, failure analysis și troubleshooting, exact la nivel studențesc."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
-    "title": "Specialist Administrare Retele Industriale (OT)",
-    "company": "E-INFRA S.A.",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
+    "title": "Electronics Hardware Design Engineer",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "Cluj-Napoca",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-11-23T17:54:12Z",
+    "date": "2026-11-24T17:21:07.291Z",
     "status": "scraped",
     "tags": [
-      "Retele",
-      "Securitate"
+      "proiectare hardware",
+      "embedded auto"
+    ],
+    "matchPercentage": 90,
+    "reason": "Proiectarea și validarea hardware-ului auto powertrain folosesc direct competențele de proiectare hardware și embedded auto, fără cerință de senioritate în anunț."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer",
+    "title": "Electronics Development Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-24T17:21:07.291Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare hardware",
+      "embedded auto"
     ],
     "matchPercentage": 88,
-    "reason": "Administrarea rețelelor industriale Ethernet și OT folosește direct competențele de rețele, comutare/rutare și securitate."
+    "reason": "Dezvoltarea hardware-ului pentru automotive powertrain se potrivește direct cu proiectarea circuitelor și sistemele embedded auto."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
@@ -43,66 +59,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-23T17:47:51.138Z",
+    "date": "2026-11-24T17:21:07.291Z",
     "status": "scraped",
     "tags": [
-      "programare embedded",
-      "prelucrare imagini"
+      "embedded",
+      "C/C++"
     ],
     "matchPercentage": 88,
-    "reason": "Working student cu dezvoltare de software embedded și componente computer vision pe hardware dedicat pentru ADAS auto, folosind direct programarea embedded și prelucrarea imaginilor."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
-    "title": "Electronics Hardware Design Engineer",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-23T17:47:51.138Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare hardware",
-      "embedded auto"
-    ],
-    "matchPercentage": 85,
-    "reason": "Proiectare hardware electronica automotive powertrain, potrivire directa cu proiectarea de circuite si embedded auto."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer",
-    "title": "Electronics Development Engineer",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-23T17:47:51.138Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare hardware",
-      "masuratori electronice"
-    ],
-    "matchPercentage": 85,
-    "reason": "Dezvoltare si validare hardware electronic pentru automotive, direct in domeniul proiectarii de circuite si testarii."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3277202",
-    "title": "TEHNICIAN ECHIPAMENTE DE CALCUL SI RETELE",
-    "company": "OPTIMEAT SRL",
-    "location": [
-      "BUCURESTI SECTORUL 2",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-16T13:11:14Z",
-    "status": "tested",
-    "tags": [
-      "Retele",
-      "Hardware"
-    ],
-    "matchPercentage": 85,
-    "reason": "Tehnicianul de echipamente de calcul și rețele cere studii superioare și sub 3 ani experiență, domeniu direct din competențele de rețele."
+    "reason": "Dezvoltarea componentelor software embedded pe hardware dedicat ADAS folosește direct programarea în C/C++, arhitectura microprocesoarelor și aplicațiile auto."
   },
   {
     "url": "https://www.bestjobs.eu/loc-de-munca/tehnician-in-ingineria-telecomunicatiilor",
@@ -119,98 +83,62 @@
       "Telecomunicatii",
       "Retele"
     ],
-    "matchPercentage": 78,
-    "reason": "Poziția de tehnician în ingineria telecomunicațiilor folosește direct competențele de telecomunicații și rețele, la nivel entry-level."
+    "matchPercentage": 85,
+    "reason": "Rol de tehnician în ingineria telecomunicațiilor, domeniu direct din competențele mele, fără cerințe de senioritate."
   },
   {
-    "url": "https://multijobs.ro/job/tehnician-telecomunicatii-retele-fibra-optica/767",
-    "title": "Tehnician Telecomunicatii Retele Fibra Optica",
-    "company": "E-INFRA S.A.",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3277202",
+    "title": "TEHNICIAN ECHIPAMENTE DE CALCUL SI RETELE",
+    "company": "OPTIMEAT SRL",
     "location": [
-      "Iași",
+      "BUCURESTI SECTORUL 2",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-17T13:28:39Z",
-    "status": "tested",
-    "tags": [
-      "Fibra optica",
-      "Retele"
-    ],
-    "matchPercentage": 75,
-    "reason": "Lucrul cu rețele de fibră optică se încadrează direct la telecomunicații și rețele, iar titlul de tehnician sugerează nivel entry-level."
-  },
-  {
-    "url": "https://multijobs.ro/job/tehnician-retele-telecomunicatii/2493",
-    "title": "Tehnician Retele Telecomunicatii",
-    "company": "PRO CONECT SRL",
-    "location": [
-      "Suceava",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T11:10:32Z",
+    "date": "2026-11-16T13:11:14Z",
     "status": "tested",
     "tags": [
       "Retele",
-      "Telecomunicatii"
+      "Comutatie"
     ],
-    "matchPercentage": 75,
-    "reason": "Tehnicianul de rețele de telecomunicații corespunde competențelor de implementare de rețele, fără cerințe senioriale."
+    "matchPercentage": 82,
+    "reason": "Tehnician echipamente de calcul și rețele, studii superioare și sub 3 ani experiență, domeniu direct."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
-    "title": "Inginer Proiectant Instalatii Secundare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-23T17:40:40Z",
-    "status": "scraped",
-    "tags": [
-      "achizitii date",
-      "reglare control"
-    ],
-    "matchPercentage": 72,
-    "reason": "Schemele de protectie si comanda, interfetele SCADA si echipamentele de automatizare folosesc direct competentele de achizitii de date, reglare si control si electronica de putere, iar titlul nu cere experienta de senior."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
-    "title": "Inginer Proiectant Instalatii Secundare",
-    "company": "ELECTROGRUP SA",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
+    "title": "Specialist Administrare Retele Industriale (OT)",
+    "company": "E-INFRA S.A.",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-23T17:40:40Z",
+    "date": "2026-11-24T17:26:51Z",
     "status": "scraped",
     "tags": [
-      "achizitii date",
-      "reglare control"
+      "Retele",
+      "SCADA"
     ],
-    "matchPercentage": 72,
-    "reason": "Schemele de protectie si comanda, interfetele SCADA si echipamentele de automatizare folosesc direct competentele de achizitii de date, reglare si control si electronica de putere, iar titlul nu cere experienta de senior."
+    "matchPercentage": 80,
+    "reason": "Administrare de rețele industriale Ethernet/fibră, SCADA și securitate OT, compatibil cu competențele de rețelistică."
   },
   {
-    "url": "https://multijobs.ro/job/tehnician-retea-telecomunicatii-si-mentenanta/6430",
-    "title": "Tehnician Retea -Telecomunicatii si Mentenanta",
-    "company": "MULTIDATA MANAGEMENT S.R.L.",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0",
+    "title": "Tehnician Telecomunicatii",
+    "company": "DIRECT ONE SA",
     "location": [
-      "Giurgiu",
+      "Brașov",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-17T09:36:29Z",
-    "status": "tested",
+    "date": "2026-11-24T16:57:00Z",
+    "status": "scraped",
     "tags": [
-      "Retele",
-      "Telecomunicatii"
+      "telecomunicații",
+      "rețele"
     ],
-    "matchPercentage": 72,
-    "reason": "Mentenanța și configurarea rețelelor de telecomunicații folosesc competențele de rețele, la nivel de tehnician."
+    "matchPercentage": 78,
+    "reason": "Tehnician telecomunicații cu instalare și testare fibră optică, domeniu direct, iar cerința de minim 3 ani se încadrează la nivel mid."
   },
   {
     "url": "https://www.leohr.ro/jobs/inginer-echipamente-testare/53/",
@@ -224,65 +152,83 @@
     "date": "2026-11-17T14:39:26Z",
     "status": "tested",
     "tags": [
-      "Testare",
-      "Masuratori"
+      "testare",
+      "măsurători"
     ],
-    "matchPercentage": 70,
-    "reason": "Titlul de inginer pentru echipamente de testare corespunde ariei de testare și măsurători, dar descrierea nu confirmă sarcinile sau nivelul."
+    "matchPercentage": 75,
+    "reason": "Inginer echipamente de testare: domeniu direct (testare și măsurători electronice), titlu fără nivel senior, deși anunțul nu detaliază experiența."
   },
   {
-    "url": "https://multijobs.ro/job/inginer-proiectant-sisteme-fotovoltaice/2565",
-    "title": "Inginer Proiectant Sisteme Fotovoltaice",
-    "company": "GENERAL ELECTRO PROEXIM SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3366286",
+    "title": "TEHNICIAN ELECTRONICA",
+    "company": "DIGITAL BIT SRL",
+    "location": [
+      "BUCURESTI SECTORUL 2",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-16T13:11:14Z",
+    "status": "tested",
+    "tags": [
+      "scheme electronice",
+      "măsurători electronice"
+    ],
+    "matchPercentage": 72,
+    "reason": "Diagnosticarea microcircuitelor și plăcilor de bază, citirea schemelor electronice și folosirea aparatelor de măsură sunt sarcini electronice la nivel entry-level."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
+    "title": "Inginer Proiectant Instalatii Secundare",
+    "company": "ELECTROGRUP SA",
     "location": [
       "Bucuresti",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-17T15:26:16Z",
-    "status": "tested",
+    "date": "2026-11-24T17:12:01Z",
+    "status": "scraped",
     "tags": [
-      "electronica putere",
-      "surse alimentare"
+      "scheme circuite",
+      "reglare control"
     ],
-    "matchPercentage": 66,
-    "reason": "Proiectarea sistemelor fotovoltaice implica electronica de putere prin invertoare si dimensionarea componentelor, iar titlul nu impune o experienta indelungata."
+    "matchPercentage": 72,
+    "reason": "Schemele de protectie si comanda, dimensionarea echipamentelor de automatizare si integrarea SCADA folosesc partial competentele de proiectare circuite si reglare/control, iar anuntul nu cere nivel senior."
   },
   {
-    "url": "https://multijobs.ro/job/tehnician-curenti-slabi-telecomunicatii/4099",
-    "title": "Tehnician curenti slabi/telecomunicatii",
-    "company": "WAVENET SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
+    "title": "Inginer Proiectant Instalatii Secundare",
+    "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-17T09:21:15Z",
-    "status": "tested",
+    "date": "2026-11-24T17:12:01Z",
+    "status": "scraped",
     "tags": [
-      "Telecomunicatii",
-      "Electronica"
+      "scheme circuite",
+      "reglare control"
     ],
-    "matchPercentage": 66,
-    "reason": "Curenții slabi și telecomunicațiile folosesc parțial competențele de circuite electronice și rețele, la nivel de tehnician."
+    "matchPercentage": 72,
+    "reason": "Schemele de protectie si comanda, dimensionarea echipamentelor de automatizare si integrarea SCADA folosesc partial competentele de proiectare circuite si reglare/control, iar anuntul nu cere nivel senior."
   },
   {
-    "url": "https://jobs.borgdesign.ro/#pos_2",
-    "title": "Junior Web Developer",
-    "company": "BORG DESIGN SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/EtbUWrw5yM",
+    "title": "Inginer Proiectant Joasa Tensiune &amp; Curenti Slabi",
+    "company": "DIRECT ONE SA",
     "location": [
-      "București",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-23T17:36:40.505Z",
+    "date": "2026-11-24T16:57:00Z",
     "status": "scraped",
     "tags": [
-      "tehnologii web",
-      "inginerie software"
+      "scheme circuite",
+      "circuite electronice"
     ],
-    "matchPercentage": 65,
-    "reason": "Poziție junior de dezvoltare web care folosește direct competențele de tehnologii web și inginerie software."
+    "matchPercentage": 70,
+    "reason": "Proiectarea instalatiilor de joasa tensiune si a sistemelor de curenti slabi (CCTV, control acces) foloseste partial competentele de scheme si circuite electronice, fara cerinta de senior."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/QySfQRgesf",
@@ -293,50 +239,50 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-23T17:22:06Z",
+    "date": "2026-11-24T16:57:00Z",
     "status": "scraped",
     "tags": [
-      "Retele",
-      "Securitate"
+      "Securitate",
+      "Optoelectronica"
     ],
-    "matchPercentage": 65,
-    "reason": "Configurarea platformelor VMS, integrarea prin protocoale și testele FAT/SAT folosesc parțial competențele de rețele și securitate, iar 2 ani experiență este acceptabil."
+    "matchPercentage": 66,
+    "reason": "Tehnician sisteme de securitate cu 2 ani experiență, folosește protocoale, senzori și teste FAT/SAT."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3333052",
-    "title": "TEHNICIAN RETELE DE TELECOMUNICATII",
-    "company": "DELTANET SRL",
+    "url": "https://www.jobradar24.ro/anunt/angajam-inginer-proiectant-in-domeniul-electric-7j4pqq",
+    "title": "Angajam Inginer proiectant in domeniul electric",
+    "company": "DALA DSC HR S.R.L.",
     "location": [
-      "BOD",
+      "Brașov",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-16T13:11:14Z",
-    "status": "verified",
+    "date": "2026-11-17T15:36:24Z",
+    "status": "tested",
     "tags": [
-      "Retele",
-      "Telecomunicatii"
+      "proiectare circuite",
+      "scheme electrice"
     ],
-    "matchPercentage": 64,
-    "reason": "Tehnicianul de rețele de telecomunicații acceptă 0 ani experiență și folosește competențe de rețele, deși munca e în mare parte fizică."
+    "matchPercentage": 62,
+    "reason": "Proiectarea sistemelor electrice se suprapune partial pe competentele de circuite si scheme, iar anuntul nu impune experienta indelungata."
   },
   {
-    "url": "https://jobs.borgdesign.ro/#pos_7",
-    "title": "Junior Developer AI",
+    "url": "https://jobs.borgdesign.ro/#pos_2",
+    "title": "Junior Web Developer",
     "company": "BORG DESIGN SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-23T17:36:40.505Z",
+    "date": "2026-11-24T17:06:24.251Z",
     "status": "scraped",
     "tags": [
-      "Python",
-      "analiza numerica"
+      "inginerie software",
+      "tehnologii web"
     ],
     "matchPercentage": 62,
-    "reason": "Poziție junior de dezvoltare software care valorifică programarea în Python și analiza numerica din planul de învățământ."
+    "reason": "Nivelul junior și sarcinile de dezvoltare software folosesc competențele de inginerie software și tehnologii web, deși domeniul e periferic față de electronica."
   },
   {
     "url": "https://8ore.ro/locuri-de-munca/tehnician-telecomunicatii",
@@ -350,27 +296,29 @@
     "date": "2026-11-17T08:26:38Z",
     "status": "tested",
     "tags": [
+      "Comunicatii mobile",
       "Telecomunicatii"
     ],
     "matchPercentage": 62,
-    "reason": "Intervențiile pe teren la operatori mobili țin de telecomunicații, dar sunt predominant fizice, fără proiectare sau configurare avansată."
+    "reason": "Tehnician în telecomunicațiile operatorilor mobili, nivel entry, deși descrierea pune accent pe lucrul în teren."
   },
   {
-    "url": "https://jobs.borgdesign.ro/#pos_10",
-    "title": "SQL Developer",
-    "company": "BORG DESIGN SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3333052",
+    "title": "TEHNICIAN RETELE DE TELECOMUNICATII",
+    "company": "DELTANET SRL",
     "location": [
-      "București",
+      "BOD",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-23T17:36:40.505Z",
-    "status": "scraped",
+    "date": "2026-11-16T13:11:14Z",
+    "status": "verified",
     "tags": [
-      "inginerie software"
+      "Telecomunicatii",
+      "Retele"
     ],
-    "matchPercentage": 60,
-    "reason": "Poziție de dezvoltator .NET la nivel de student/absolvent, cu sarcini de software engineering, deși fără competențe de bază de date în listă."
+    "matchPercentage": 62,
+    "reason": "Tehnician rețele de telecomunicații cu 0 ani experiență, domeniu parțial relevant, sarcini de montaj în teren."
   },
   {
     "url": "https://www.randstad.ro/locuri-de-munca/tehnician-electromecanic-si-automatizari_catelu_5491/",
@@ -381,14 +329,67 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-23T17:19:41.435Z",
+    "date": "2026-11-24T16:56:45.425Z",
     "status": "scraped",
     "tags": [
-      "Automatizari",
-      "Reglare"
+      "Reglare control",
+      "Electronica putere"
+    ],
+    "matchPercentage": 62,
+    "reason": "Tehnician electromecanic și automatizări în mentenanță, competențe parțiale în reglare și electronică de putere."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-24T17:12:01Z",
+    "status": "scraped",
+    "tags": [
+      "electronica putere",
+      "scheme circuite"
     ],
     "matchPercentage": 60,
-    "reason": "Automatizările și electromecanica folosesc parțial competențele de reglare și control, într-un rol de mentenanță la nivel de tehnician."
+    "reason": "Schemele monofilare si dimensionarea echipamentelor primare din statii electrice se suprapun partial cu electronica de putere si proiectarea circuitelor."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-24T17:12:01Z",
+    "status": "scraped",
+    "tags": [
+      "electronica putere",
+      "scheme circuite"
+    ],
+    "matchPercentage": 60,
+    "reason": "Schemele monofilare si dimensionarea echipamentelor primare din statii electrice se suprapun partial cu electronica de putere si proiectarea circuitelor."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3290125",
+    "title": "UCENIC - Tehnician de telecomunicatii***",
+    "company": "RAPIDELECTROINSTAL S.R.L.",
+    "location": [
+      "CALARASI",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-16T13:11:14Z",
+    "status": "verified",
+    "tags": [
+      "Telecomunicatii"
+    ],
+    "matchPercentage": 60,
+    "reason": "Ucenic tehnician în telecomunicații, nivel de început potrivit, cu sarcini limitate la instalări în teren."
   },
   {
     "url": "https://www.randstad.ro/locuri-de-munca/tehnician-sisteme-securitate-romania_cluj-napoca_5487/",
@@ -399,13 +400,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-23T17:19:41.435Z",
+    "date": "2026-11-24T16:56:45.424Z",
     "status": "scraped",
     "tags": [
       "Securitate",
       "Retele"
     ],
     "matchPercentage": 60,
-    "reason": "Implementarea și mentenanța sistemelor de securitate ating parțial competențele de rețele și securitate, la nivel de tehnician."
+    "reason": "Implementare și mentenanță a sistemelor de securitate, domeniu parțial legat de rețele și securitate."
   }
 ]
