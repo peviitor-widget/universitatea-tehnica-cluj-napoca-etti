@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3277202",
+    "title": "TEHNICIAN ECHIPAMENTE DE CALCUL SI RETELE",
+    "company": "OPTIMEAT SRL",
+    "location": [
+      "BUCURESTI SECTORUL 2",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-16T13:11:14Z",
+    "status": "tested",
+    "tags": [
+      "retele calculatoare",
+      "protocoale"
+    ],
+    "matchPercentage": 85,
+    "reason": "Tehnicianul de echipamente de calcul și rețele solicită direct implementarea rețelelor și protocoalelor, cu sub 3 ani experiență."
+  },
+  {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
     "title": "Working Student Embedded ADAS Software",
     "company": "ROBERT BOSCH SRL",
@@ -8,14 +26,50 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-25T17:00:02.313Z",
+    "date": "2026-11-26T16:40:48.551Z",
     "status": "scraped",
     "tags": [
-      "programare embedded",
-      "sisteme auto"
+      "Embedded",
+      "C/C++"
     ],
-    "matchPercentage": 88,
-    "reason": "Dezvoltarea componentelor software pe hardware embedded pentru ADAS folosește direct programarea embedded, arhitectura microprocesoarelor și electronica auto, la nivel de student."
+    "matchPercentage": 85,
+    "reason": "Dezvoltarea componentelor software embedded pentru ADAS pe hardware dedicat foloseste direct programarea C/C++ si sistemele embedded auto."
+  },
+  {
+    "url": "https://www.bestjobs.eu/loc-de-munca/tehnician-in-ingineria-telecomunicatiilor",
+    "title": "Tehnician in ingineria telecomunicațiilor",
+    "company": "TELECOMUNICATII C.F.R. SA",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-17T13:48:21Z",
+    "status": "tested",
+    "tags": [
+      "telecomunicatii",
+      "retele"
+    ],
+    "matchPercentage": 82,
+    "reason": "Rolul de tehnician în ingineria telecomunicațiilor folosește direct competențele de telecomunicații și rețele, la nivel de începător."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
+    "title": "Specialist Administrare Retele Industriale (OT)",
+    "company": "E-INFRA S.A.",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-26T16:43:55Z",
+    "status": "scraped",
+    "tags": [
+      "retele",
+      "securitate cibernetica"
+    ],
+    "matchPercentage": 78,
+    "reason": "Administrarea rețelelor industriale OT implică configurare de echipamente de rețea, conectivitate și securitate, potrivite unui nivel mid."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
@@ -26,14 +80,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-25T16:56:50Z",
+    "date": "2026-11-26T16:35:46Z",
     "status": "scraped",
     "tags": [
-      "reglare control",
-      "achizitii date"
+      "achizitii date",
+      "control"
     ],
-    "matchPercentage": 70,
-    "reason": "Schemele de protectie/comanda, automatizarile si interfetele SCADA folosesc direct reglarea/controlul si achizitiile de date, iar postul e de proiectant fara cerinte senior."
+    "matchPercentage": 75,
+    "reason": "Schemele de protectie, automatizarile si interfetele SCADA folosesc direct competente de proiectare circuite si achizitii de date, iar anuntul nu cere experienta indelungata."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
@@ -44,14 +98,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-25T16:56:50Z",
+    "date": "2026-11-26T16:35:46Z",
     "status": "scraped",
     "tags": [
-      "reglare control",
-      "achizitii date"
+      "achizitii date",
+      "control"
     ],
-    "matchPercentage": 70,
-    "reason": "Schemele de protectie/comanda, automatizarile si interfetele SCADA folosesc direct reglarea/controlul si achizitiile de date, iar postul e de proiectant fara cerinte senior."
+    "matchPercentage": 75,
+    "reason": "Schemele de protectie, automatizarile si interfetele SCADA folosesc direct competente de proiectare circuite si achizitii de date, iar anuntul nu cere experienta indelungata."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/EtbUWrw5yM",
@@ -62,31 +116,121 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-25T16:46:35Z",
+    "date": "2026-11-26T16:22:06Z",
     "status": "scraped",
     "tags": [
-      "circuite electronice",
-      "electronica putere"
+      "proiectare circuite",
+      "dimensionare"
     ],
-    "matchPercentage": 65,
-    "reason": "Curentii slabi (CCTV, control acces, smart home) si schemele de joasa tensiune folosesc circuite electronice si electronica de putere, la nivel de proiectant fara cerinte senior."
+    "matchPercentage": 70,
+    "reason": "Proiectarea instalatiilor de joasa tensiune si a sistemelor de curenti slabi foloseste scheme electrice si dimensionarea circuitelor, fara cerinta de senioritate."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science",
-    "title": "Working student Deep Learning &amp; Data Science",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.jobradar24.ro/anunt/angajam-inginer-proiectant-in-domeniul-electric-7j4pqq",
+    "title": "Angajam Inginer proiectant in domeniul electric",
+    "company": "DALA DSC HR S.R.L.",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-17T15:36:24Z",
+    "status": "tested",
+    "tags": [
+      "proiectare circuite",
+      "electronica de putere"
+    ],
+    "matchPercentage": 70,
+    "reason": "Proiectarea sistemelor electrice se bazeaza pe competente de proiectare circuite si electronica de putere, iar anuntul nu impune experienta de senior."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-25T17:00:02.313Z",
+    "date": "2026-11-26T16:35:46Z",
     "status": "scraped",
     "tags": [
-      "procesare imagini",
-      "prelucrare semnal"
+      "dimensionare",
+      "electronica de putere"
+    ],
+    "matchPercentage": 70,
+    "reason": "Schemele monofilare si dimensionarea echipamentelor primare folosesc competente de electronica de putere si dimensionare, la nivel entry-level."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-26T16:35:46Z",
+    "status": "scraped",
+    "tags": [
+      "dimensionare",
+      "electronica de putere"
+    ],
+    "matchPercentage": 70,
+    "reason": "Schemele monofilare si dimensionarea echipamentelor primare folosesc competente de electronica de putere si dimensionare, la nivel entry-level."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/QySfQRgesf",
+    "title": "Tehnician Sisteme de Securitate",
+    "company": "DIRECT ONE SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-26T16:22:06Z",
+    "status": "scraped",
+    "tags": [
+      "securitate cibernetica",
+      "testare automata"
+    ],
+    "matchPercentage": 66,
+    "reason": "Integrarea sistemelor de securitate folosește parțial competențele de rețele, securitate și testare, iar cei 2 ani ceruți intră la nivel mid."
+  },
+  {
+    "url": "https://8ore.ro/locuri-de-munca/tehnician-telecomunicatii",
+    "title": "Tehnician telecomunicatii",
+    "company": "TELECOMUNICATII C.F.R. SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-17T08:26:38Z",
+    "status": "tested",
+    "tags": [
+      "comunicatii mobile",
+      "radiocomunicatii"
     ],
     "matchPercentage": 65,
-    "reason": "Nivelul e potrivit, iar ADAS-ul cu viziune/radar/lidar atinge parțial procesarea imaginilor și a semnalelor, dar sarcina principală e antrenarea rețelelor neuronale, competență nelistată."
+    "reason": "Lucrul în teren la operatori de telefonie mobilă folosește parțial cunoștințele de comunicății mobile, dar sarcina principală este instalarea fizică la înălțime."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/tehnician-sisteme-securitate-romania_cluj-napoca_5487/",
+    "title": "tehnician sisteme securitate romania",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-26T16:21:05.391Z",
+    "status": "scraped",
+    "tags": [
+      "retele",
+      "securitate cibernetica"
+    ],
+    "matchPercentage": 62,
+    "reason": "Implementarea și mentenanța sistemelor de securitate se suprapun parțial cu rețelele și securitatea, la nivel de tehnician."
   }
 ]
