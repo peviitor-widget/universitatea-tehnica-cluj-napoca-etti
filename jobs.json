@@ -1,5 +1,92 @@
 [
   {
+    "url": "https://aeronamic.com/vacancy/fpga-design-engineer-2",
+    "title": "FPGA Design Engineer",
+    "company": "AERONAMIC EASTERN EUROPE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.506Z",
+    "status": "scraped",
+    "tags": [
+      "FPGA",
+      "embedded"
+    ],
+    "matchPercentage": 90,
+    "reason": "Proiectarea, implementarea și testarea firmware-ului FPGA pentru industria aeronautică folosește direct competențele de FPGA și embedded."
+  },
+  {
+    "url": "https://apply.workable.com/j/93AABAA821",
+    "title": "Embedded C Software Engineer | Aviation",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-01T22:04:12.443Z",
+    "status": "scraped",
+    "tags": [
+      "embedded systems",
+      "C/C++"
+    ],
+    "matchPercentage": 88,
+    "reason": "Dezvoltare software embedded în C pentru aviație, folosind direct microcontrolere și programare embedded."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
+    "title": "Working Student Laboratory Support (Electronics Testing)",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:51:36.823Z",
+    "status": "scraped",
+    "tags": [
+      "testare electronica",
+      "masuratori"
+    ],
+    "matchPercentage": 88,
+    "reason": "Working student laborator testare electronica: analize, diagnostic si testare componente, foloseste masuratori si testare electronica."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
+    "title": "Electronics Hardware Design Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:51:36.822Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare hardware",
+      "electronica auto"
+    ],
+    "matchPercentage": 87,
+    "reason": "Proiectare hardware electronic auto cu validare/testare, potrivire directa pe circuite si embedded auto."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
+    "title": "Working Student Embedded ADAS Software",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:51:36.823Z",
+    "status": "scraped",
+    "tags": [
+      "embedded",
+      "aplicatii auto"
+    ],
+    "matchPercentage": 85,
+    "reason": "Working student Embedded ADAS Software pe hardware dedicat, potrivit pentru embedded, microcontrolere si aplicatii auto."
+  },
+  {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3236413",
     "title": "TEHNICIAN ELECTRONICA",
     "company": "UNICONSTRUCT SRL",
@@ -10,152 +97,46 @@
     "date": "2026-11-29T20:57:48.587Z",
     "status": "scraped",
     "tags": [
-      "Măsurători",
-      "Circuite"
-    ],
-    "matchPercentage": 85,
-    "reason": "Postul de tehnician electronica, fără experiență, folosește direct măsurătorile și analiza circuitelor electronice."
-  },
-  {
-    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cluj-Napoca/XMLNAME--Embedded-Software-Engineer---Networking_R00329622",
-    "title": "Embedded Software Engineer - Networking",
-    "company": "BESTJOBS RECRUTARE SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.111Z",
-    "status": "scraped",
-    "tags": [
-      "Microcontrolere",
-      "Retele calculatoare"
-    ],
-    "matchPercentage": 85,
-    "reason": "Dezvoltare embedded C++ pe microcontrolere, drivere și stive Ethernet, competențe directe la nivel mid, fără cerință senior."
-  },
-  {
-    "url": "https://www.softlead.ro/cariere/intern-junior-developer",
-    "title": "Intern Junior Developer (3 luni) @ Softlead (Hybrid, București- zona Cotroceni)",
-    "company": "SOFTLEAD MARKETPLACE S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.124Z",
-    "status": "scraped",
-    "tags": [
-      "Tehnologii web",
-      "Inginerie software"
-    ],
-    "matchPercentage": 75,
-    "reason": "Internship de 3 luni pentru studenți, cu programare web de bază, nivel ideal și domeniu parțial."
-  },
-  {
-    "url": "https://www.softlead.ro/cariere/junior-software-developer",
-    "title": "Junior Software Developer (Hybrid, București - zona Cotroceni)",
-    "company": "SOFTLEAD MARKETPLACE S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.124Z",
-    "status": "scraped",
-    "tags": [
-      "Tehnologii web",
-      "Inginerie software"
+      "electronica aplicata",
+      "masuratori"
     ],
     "matchPercentage": 72,
-    "reason": "Poziție de junior pentru studenți sau absolvenți, cu tehnologii web de bază, nivel potrivit și domeniu parțial relevant."
+    "reason": "Tehnician electronica fara experienta ceruta, potrivit pentru absolvent ETTI."
   },
   {
-    "url": "https://monefy.ro/careers/full-stack-developer",
-    "title": "Full-Stack Developer (Python + React) Technology Romania (remote) Full-time View role →",
-    "company": "MONEFY BUSINESS S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.529Z",
-    "status": "scraped",
-    "tags": [
-      "Python",
-      "Web"
-    ],
-    "matchPercentage": 70,
-    "reason": "Folosește direct programarea Python și tehnologiile web, iar cerința de un an de experiență corespunde unui post de junior."
-  },
-  {
-    "url": "https://jobs.lever.co/qualysoft/fcb5aaf2-e32c-4a68-813d-49dbf4507163",
-    "title": "Full-Stack Developer (Kotlin)",
-    "company": "QUALYSOFT INFORMATION TECHNOLOGY SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3364953",
+    "title": "INGINER ELECTRONIST TRANSPORTURI, TELECOMUNICATII",
+    "company": "PROHUMAN APT S.R.L.",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.915Z",
+    "date": "2026-11-29T20:57:48.537Z",
     "status": "scraped",
     "tags": [
-      "Tehnologii web",
-      "Inginerie software"
+      "electronică",
+      "telecomunicații"
     ],
-    "matchPercentage": 65,
-    "reason": "Full-stack Kotlin pentru aplicații enterprise, domeniu web parțial relevant și nivel mid acceptabil."
+    "matchPercentage": 72,
+    "reason": "Inginer electronist transporturi/telecomunicații, domeniu direct potrivit, deși cere 3-5 ani experiență."
   },
   {
-    "url": "https://jobs.lever.co/qualysoft/3d1c5eed-a669-427c-bab4-9caec75a1e9a",
-    "title": "PHP GO Developer - E-commerce",
-    "company": "QUALYSOFT INFORMATION TECHNOLOGY SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0",
+    "title": "Tehnician Telecomunicatii",
+    "company": "DIRECT ONE SA",
     "location": [
-      "București",
+      "Brașov",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.915Z",
+    "date": "2026-11-30T23:35:46Z",
     "status": "scraped",
     "tags": [
-      "Tehnologii web",
-      "Inginerie software"
-    ],
-    "matchPercentage": 65,
-    "reason": "Dezvoltare PHP/Go pentru e-commerce, domeniu web parțial relevant, fără cerințe senior în descriere."
-  },
-  {
-    "url": "https://vision.ro/careers/infrastructure-devops",
-    "title": "Full time Infrastructure &amp; DevOps Engineer Bucharest, Romania",
-    "company": "VISION TECHNOLOGY DEVELOPMENT SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.519Z",
-    "status": "scraped",
-    "tags": [
-      "Retele",
-      "Securitate"
+      "telecomunicații",
+      "măsurători"
     ],
     "matchPercentage": 62,
-    "reason": "Implică rețele de calculatoare, protocoale internet și securitate, iar titlul nu indică un post senior."
-  },
-  {
-    "url": "https://webgyland.ro/cariere/stagiu-de-practica",
-    "title": "Stagiu de practică",
-    "company": "WEBGY LAND S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.551Z",
-    "status": "scraped",
-    "tags": [
-      "Web",
-      "Retele"
-    ],
-    "matchPercentage": 60,
-    "reason": "Este un stagiu cu trasee de dezvoltare web și DevOps care folosesc competențele mele, deși oferta include și domenii străine."
+    "reason": "Tehnician telecom cu fibră optică și măsurători, domeniu relevant și experiență de ~3 ani la limită."
   }
 ]
