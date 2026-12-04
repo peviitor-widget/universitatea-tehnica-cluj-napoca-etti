@@ -1,21 +1,21 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
-    "title": "Working Student Embedded ADAS Software",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://apply.workable.com/j/93AABAA821",
+    "title": "Embedded C Software Engineer | Aviation",
+    "company": "GARMIN SERV SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
+    "date": "2026-12-03T17:59:32.049Z",
     "status": "scraped",
     "tags": [
-      "Embedded",
-      "C/C++"
+      "embedded systems",
+      "programare C"
     ],
     "matchPercentage": 92,
-    "reason": "Rol de working student în software embedded ADAS pe hardware dedicat, aliniat direct cu sistemele embedded și aplicațiile auto."
+    "reason": "Post de Embedded C Software Engineer în aviație, potrivire directă pe embedded systems și programare C."
   },
   {
     "url": "https://aeronamic.com/vacancy/fpga-design-engineer-2",
@@ -25,67 +25,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.506Z",
+    "date": "2026-12-03T17:59:31.887Z",
     "status": "scraped",
     "tags": [
       "FPGA",
       "embedded"
     ],
     "matchPercentage": 90,
-    "reason": "Proiectare, implementare și testare firmware/FPGA pentru industria aeronautică se potrivește direct cu competențele de sisteme FPGA și embedded."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
-    "title": "Electronics Hardware Design Engineer",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare hardware",
-      "electronica auto"
-    ],
-    "matchPercentage": 88,
-    "reason": "Proiectare hardware electronic pentru automotive, potrivire directă cu competențele de hardware și electronica auto."
-  },
-  {
-    "url": "https://apply.workable.com/j/93AABAA821",
-    "title": "Embedded C Software Engineer | Aviation",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T03:34:20.275Z",
-    "status": "scraped",
-    "tags": [
-      "embedded systems",
-      "C/C++"
-    ],
-    "matchPercentage": 88,
-    "reason": "Dezvoltare embedded in C pentru aviatie, foloseste direct microcontrolerele, programarea C si sistemele embedded."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
-    "title": "Specialist Administrare Retele Industriale (OT)",
-    "company": "E-INFRA S.A.",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:58:18Z",
-    "status": "scraped",
-    "tags": [
-      "retele",
-      "securitate"
-    ],
-    "matchPercentage": 82,
-    "reason": "Administrarea rețelelor industriale Ethernet/fibră, diagnosticarea comunicațiilor și securitatea OT folosesc direct competențele de rețele și securitate."
+    "reason": "Proiectarea, implementarea și testarea firmware-ului FPGA pentru industria aeronautică se potrivește direct competențelor de FPGA și embedded."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3236413",
@@ -95,32 +42,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.587Z",
+    "date": "2026-12-03T17:59:32.026Z",
     "status": "scraped",
     "tags": [
-      "electronica",
-      "testare"
+      "electronica aplicata",
+      "masuratori"
     ],
-    "matchPercentage": 75,
-    "reason": "Tehnician electronică, domeniu direct relevant și nivel de entry-level fără experiență."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science",
-    "title": "Working student Deep Learning &amp; Data Science",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
-    "status": "scraped",
-    "tags": [
-      "Python",
-      "Prelucrarea imaginilor"
-    ],
-    "matchPercentage": 74,
-    "reason": "Working student in Deep Learning pentru ADAS, folosind Python, prelucrarea imaginilor si semnalelor radar/lidar, relevant pentru ETTI."
+    "matchPercentage": 82,
+    "reason": "Post de tehnician electronică, fără experiență, cu aplicare directă a competențelor de electronică și măsurători."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3364956",
@@ -131,84 +60,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.537Z",
-    "status": "scraped",
-    "tags": [
-      "retele",
-      "telecomunicatii"
-    ],
-    "matchPercentage": 65,
-    "reason": "Post de tehnician în rețele de telecomunicații cu sub 3 ani experiență, domeniu parțial acoperit de competențele de rețelistică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0",
-    "title": "Tehnician Telecomunicatii",
-    "company": "DIRECT ONE SA",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:10:08Z",
-    "status": "scraped",
-    "tags": [
-      "telecomunicatii",
-      "masuratori"
-    ],
-    "matchPercentage": 64,
-    "reason": "Tehnician telecomunicatii cu lucrari de fibra optica si masuratori, partial in domeniu si nivel acceptabil."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/tehnician-electromecanic-si-automatizari_catelu_5531/",
-    "title": "tehnician electromecanic și automatizări",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "Catelu",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:08:26.097Z",
-    "status": "scraped",
-    "tags": [
-      "reglare",
-      "putere"
-    ],
-    "matchPercentage": 62,
-    "reason": "Rolul de tehnician electromecanic și automatizări în mentenanță folosește parțial competențele de reglare/control și electronică de putere, la nivel acceptabil."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3421279",
-    "title": "TEHNICIAN RETELE DE TELECOMUNICATII",
-    "company": "PLASTIFLEX SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.512Z",
+    "date": "2026-12-03T17:59:31.820Z",
     "status": "scraped",
     "tags": [
       "telecomunicatii",
       "retele"
     ],
-    "matchPercentage": 61,
-    "reason": "Tehnician retele telecomunicatii fara experienta, potrivire partiala pe domeniul telecom."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3333052",
-    "title": "TEHNICIAN RETELE DE TELECOMUNICATII",
-    "company": "DELTANET S.R.L.",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.556Z",
-    "status": "scraped",
-    "tags": [
-      "telecomunicatii",
-      "retele"
-    ],
-    "matchPercentage": 61,
-    "reason": "Tehnician retele telecomunicatii entry-level, potrivire partiala pe domeniul telecom."
+    "matchPercentage": 68,
+    "reason": "Tehnician retele de telecomunicatii, nivel entry cu putina experienta, foloseste direct competentele de telecomunicatii si retele."
   }
 ]
