@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://apply.workable.com/j/93AABAA821",
-    "title": "Embedded C Software Engineer | Aviation",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.049Z",
-    "status": "scraped",
-    "tags": [
-      "embedded systems",
-      "programare C"
-    ],
-    "matchPercentage": 92,
-    "reason": "Post de Embedded C Software Engineer în aviație, potrivire directă pe embedded systems și programare C."
-  },
-  {
     "url": "https://aeronamic.com/vacancy/fpga-design-engineer-2",
     "title": "FPGA Design Engineer",
     "company": "AERONAMIC EASTERN EUROPE SRL",
@@ -32,7 +14,76 @@
       "embedded"
     ],
     "matchPercentage": 90,
-    "reason": "Proiectarea, implementarea și testarea firmware-ului FPGA pentru industria aeronautică se potrivește direct competențelor de FPGA și embedded."
+    "reason": "Proiectare și testare firmware FPGA pentru industria aeronautică, potrivire directă cu competențele de FPGA și embedded."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
+    "title": "Electronics Hardware Design Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare hardware",
+      "electronica auto"
+    ],
+    "matchPercentage": 88,
+    "reason": "Proiectare hardware electronic pentru automotive, potrivire directa de domeniu si nivel."
+  },
+  {
+    "url": "https://apply.workable.com/j/93AABAA821",
+    "title": "Embedded C Software Engineer | Aviation",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T18:52:06.407Z",
+    "status": "scraped",
+    "tags": [
+      "embedded",
+      "C/C++"
+    ],
+    "matchPercentage": 86,
+    "reason": "Embedded C software engineer in aviatie foloseste direct programarea embedded C/C++ pe microcontrolere."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer",
+    "title": "Electronics Development Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare hardware",
+      "electronica auto"
+    ],
+    "matchPercentage": 85,
+    "reason": "Dezvoltare hardware electronic pentru automotive, potrivire directa de domeniu si nivel."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
+    "title": "Working Student Laboratory Support (Electronics Testing)",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "testare electronica",
+      "masuratori"
+    ],
+    "matchPercentage": 85,
+    "reason": "Suport de laborator pentru testare si analiza electronica, nivel de student."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3236413",
@@ -45,28 +96,81 @@
     "date": "2026-12-03T17:59:32.026Z",
     "status": "scraped",
     "tags": [
-      "electronica aplicata",
+      "electronica",
       "masuratori"
     ],
-    "matchPercentage": 82,
-    "reason": "Post de tehnician electronică, fără experiență, cu aplicare directă a competențelor de electronică și măsurători."
+    "matchPercentage": 72,
+    "reason": "Post de tehnician electronica fara experienta, potrivit ca nivel si domeniu."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3364956",
-    "title": "TEHNICIAN RETELE DE TELECOMUNICATII",
-    "company": "PROHUMAN APT S.R.L.",
+    "url": "https://www.electroglobal.ro/cariere/inginer-automatist",
+    "title": "Inginer automatist",
+    "company": "ELECTROGLOBAL S.A.",
     "location": [
-      "București",
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-04T18:52:06.210Z",
+    "status": "scraped",
+    "tags": [
+      "C/C++",
+      "reglare si control"
+    ],
+    "matchPercentage": 62,
+    "reason": "Dezvoltare PLC/HMI/SCADA cu programare C/C++, apropiat de control si embedded."
+  },
+  {
+    "url": "https://www.publi24.ro/anunturi/locuri-de-munca/constructii-arhitectura-design/electricieni/anunt/proiectant-tablouri-electrice-e-plan/f92d46g006d37755eie7g1h5800g0f55.html",
+    "title": "Proiectant tablouri electrice (e-plan)",
+    "company": "KARDYNAL INTSERV OFFICE SRL",
+    "location": [
+      "Ploiesti",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.820Z",
+    "date": "2026-12-04T06:25:31Z",
+    "status": "scraped",
+    "tags": [
+      "proiectare circuite",
+      "tehnici CAD"
+    ],
+    "matchPercentage": 62,
+    "reason": "Proiectare de tablouri electrice cu EPLAN foloseste proiectarea de circuite/scheme si tehnici CAD, dar tine de instalatii electrice mai mult decat de electronica aplicata."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0",
+    "title": "Tehnician Telecomunicatii",
+    "company": "DIRECT ONE SA",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:18:13Z",
     "status": "scraped",
     "tags": [
       "telecomunicatii",
+      "masuratori"
+    ],
+    "matchPercentage": 62,
+    "reason": "Instalarea, mentenanța și testarea fibrelor optice folosesc direct competențe de telecomunicații și măsurători, cu experiență minimă de 3 ani la limita nivelului mid."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/QySfQRgesf",
+    "title": "Tehnician Sisteme de Securitate",
+    "company": "DIRECT ONE SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:18:13Z",
+    "status": "scraped",
+    "tags": [
+      "electronica",
       "retele"
     ],
-    "matchPercentage": 68,
-    "reason": "Tehnician retele de telecomunicatii, nivel entry cu putina experienta, foloseste direct competentele de telecomunicatii si retele."
+    "matchPercentage": 62,
+    "reason": "Dimensionarea, integrarea și testarea sistemelor electronice de securitate folosesc competențe de electronică, senzori și rețele, cu 2 ani experiență la nivel mid."
   }
 ]
