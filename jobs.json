@@ -7,14 +7,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.787Z",
+    "date": "2026-12-06T15:28:18.524Z",
     "status": "scraped",
     "tags": [
       "proiectare hardware",
       "electronica auto"
     ],
-    "matchPercentage": 85,
-    "reason": "Proiectare hardware electronic pentru automotive, direct pe competentele tale si nivel de inginer."
+    "matchPercentage": 90,
+    "reason": "Proiectare hardware electronică pentru automotive, potrivire directă cu proiectarea de circuite și electronica auto."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer",
@@ -24,14 +24,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.787Z",
+    "date": "2026-12-06T15:28:18.524Z",
     "status": "scraped",
     "tags": [
       "proiectare hardware",
       "electronica auto"
     ],
-    "matchPercentage": 85,
-    "reason": "Dezvoltare si validare hardware electronic auto, potrivire directa cu proiectarea de circuite."
+    "matchPercentage": 90,
+    "reason": "Proiectare și dezvoltare hardware electronică auto, potrivire directă cu competențele de circuite și electronica auto."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
@@ -41,31 +41,50 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.787Z",
+    "date": "2026-12-06T15:28:18.524Z",
     "status": "scraped",
     "tags": [
-      "masuratori electronice",
-      "testare"
+      "testare electronica",
+      "masuratori"
     ],
-    "matchPercentage": 82,
-    "reason": "Stagiu de student pentru testare si analiza electronica, nivel si domeniu potrivite."
+    "matchPercentage": 85,
+    "reason": "Stagiu de testare și diagnosticare electronică, potrivit nivelului de student și competențelor de măsurători."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156335389-working-student-in-manufacturing-engineering-support",
-    "title": "Working Student in Manufacturing Engineering Support",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
+    "title": "Specialist Administrare Retele Industriale (OT)",
+    "company": "E-INFRA S.A.",
     "location": [
-      "România"
+      "Cluj-Napoca",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
+    "date": "2026-12-06T15:30:20Z",
     "status": "scraped",
     "tags": [
-      "testare automata",
-      "instrumentatie"
+      "Rețele calculatoare",
+      "Telecomunicații"
     ],
     "matchPercentage": 72,
-    "reason": "Suport inginerie de fabricație în mediu de producție; poate implica procese/echipamente, dar descrierea e generică."
+    "reason": "Administrare rețele industriale OT (Ethernet/fibră) se potrivește cu competențe de rețele și comunicații; nivelul nu este senior."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0",
+    "title": "Tehnician Telecomunicatii",
+    "company": "DIRECT ONE SA",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:14:07Z",
+    "status": "scraped",
+    "tags": [
+      "Telecomunicații",
+      "Măsurători"
+    ],
+    "matchPercentage": 68,
+    "reason": "Rol de tehnician telecomunicații cu fibra optică și măsurători, relevant domeniului, cu experiență minimă la limita acceptată."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150104699-working-student-production-it",
@@ -75,100 +94,13 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
+    "date": "2026-12-06T15:28:18.525Z",
     "status": "scraped",
     "tags": [
-      "retele",
-      "C/C++"
+      "rețele de calculatoare",
+      "infrastructură IT"
     ],
-    "matchPercentage": 70,
-    "reason": "IT în producție (infrastructură/proiecte IT); relevant parțial pentru competențe software/rețele, mai puțin pentru electronică hardware."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150958359-working-student-industrial-engineering",
-    "title": "Working Student - Industrial Engineering",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
-    "status": "scraped",
-    "tags": [
-      "achizitii de date",
-      "procese"
-    ],
-    "matchPercentage": 68,
-    "reason": "Inginerie industrială cu KPI și suport producție; relevant parțial (procese/analiză date) dar nu direct pe proiectare electronică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
-    "title": "Inginer Proiectant Instalatii Secundare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:21:22Z",
-    "status": "scraped",
-    "tags": [
-      "SCADA",
-      "automatizare"
-    ],
-    "matchPercentage": 65,
-    "reason": "Proiectare scheme de protectie/comanda si integrare SCADA foloseste partial competente de automatizare si control."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
-    "title": "Inginer Proiectant Instalatii Secundare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:21:22Z",
-    "status": "scraped",
-    "tags": [
-      "SCADA",
-      "automatizare"
-    ],
-    "matchPercentage": 65,
-    "reason": "Proiectare scheme de protectie/comanda si integrare SCADA foloseste partial competente de automatizare si control."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158482969-working-student-production-digitalization",
-    "title": "Working Student - Production Digitalization",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
-    "status": "scraped",
-    "tags": [
-      "achizitii de date",
-      "Python"
-    ],
-    "matchPercentage": 65,
-    "reason": "Digitalizare producție cu KPI/dashboards; parțial relevant pentru date/automatizare, dar mai software/BI decât electronică."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154123342-working-student-e-module-maintenance",
-    "title": "Working Student E-Module Maintenance",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
-    "status": "scraped",
-    "tags": [
-      "electronica",
-      "testare"
-    ],
-    "matchPercentage": 60,
-    "reason": "Mentenanță E-Module în producție; legătură slabă cu electronica practică, dar sarcinile sunt predominant operaționale."
+    "matchPercentage": 63,
+    "reason": "Working student în IT de producție cu infrastructură IT, parțial relevant pentru rețele de calculatoare și conectivitate."
   }
 ]
