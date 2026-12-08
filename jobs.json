@@ -7,14 +7,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
       "proiectare hardware",
-      "electronica auto"
+      "electronica"
     ],
     "matchPercentage": 90,
-    "reason": "Proiectare hardware electronică pentru automotive, potrivire directă cu proiectarea de circuite și electronica auto."
+    "reason": "Proiectare hardware electronică pentru automotive powertrain se potrivește direct cu proiectare circuite, electronica aplicată și embedded/auto."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer",
@@ -24,14 +24,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
-      "proiectare hardware",
-      "electronica auto"
+      "dezvoltare electronica",
+      "hardware"
     ],
-    "matchPercentage": 90,
-    "reason": "Proiectare și dezvoltare hardware electronică auto, potrivire directă cu competențele de circuite și electronica auto."
+    "matchPercentage": 88,
+    "reason": "Dezvoltare electronică hardware (definire, proiectare, validare, documentare) aliniată cu competențe de electronica și sisteme auto."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
@@ -41,14 +41,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
       "testare electronica",
       "masuratori"
     ],
-    "matchPercentage": 85,
-    "reason": "Stagiu de testare și diagnosticare electronică, potrivit nivelului de student și competențelor de măsurători."
+    "matchPercentage": 82,
+    "reason": "Rol de student pentru suport laborator și testare electronică, potrivit nivelului și competențelor de măsurători și testare."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
@@ -59,14 +59,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:30:20Z",
+    "date": "2026-12-07T18:59:58Z",
     "status": "scraped",
     "tags": [
-      "Rețele calculatoare",
-      "Telecomunicații"
+      "Retele",
+      "Protocoale"
     ],
-    "matchPercentage": 72,
-    "reason": "Administrare rețele industriale OT (Ethernet/fibră) se potrivește cu competențe de rețele și comunicații; nivelul nu este senior."
+    "matchPercentage": 74,
+    "reason": "Administrarea rețelelor industriale OT folosește direct cunoștințe de rețele și comunicații, dar rolul este mai degrabă de administrare decât de proiectare."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0",
@@ -77,30 +77,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:14:07Z",
+    "date": "2026-12-07T18:25:38Z",
     "status": "scraped",
     "tags": [
-      "Telecomunicații",
-      "Măsurători"
+      "Telecomunicatii",
+      "Fibra optica"
     ],
-    "matchPercentage": 68,
-    "reason": "Rol de tehnician telecomunicații cu fibra optică și măsurători, relevant domeniului, cu experiență minimă la limita acceptată."
+    "matchPercentage": 66,
+    "reason": "Rol de tehnician telecom cu fibre optice și măsurători, relevant pentru telecomunicații, dar orientat pe execuție de teren și cere 3 ani experiență."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150104699-working-student-production-it",
-    "title": "Working Student Production IT",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://jobs.borgdesign.ro/#pos_7",
+    "title": "Junior Developer AI",
+    "company": "BORG DESIGN SRL",
     "location": [
-      "România"
+      "București",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.525Z",
+    "date": "2026-12-07T18:41:30.104Z",
     "status": "scraped",
     "tags": [
-      "rețele de calculatoare",
-      "infrastructură IT"
+      "programare",
+      "inginerie software"
     ],
-    "matchPercentage": 63,
-    "reason": "Working student în IT de producție cu infrastructură IT, parțial relevant pentru rețele de calculatoare și conectivitate."
+    "matchPercentage": 60,
+    "reason": "Dezvoltare software junior cu programare si tehnologii web, dar stack .NET/C# doar partial acoperit de competentele ETTI."
   }
 ]
