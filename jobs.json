@@ -7,14 +7,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
       "proiectare hardware",
-      "electronica"
+      "electronica auto"
     ],
     "matchPercentage": 90,
-    "reason": "Proiectare hardware electronică pentru automotive powertrain se potrivește direct cu proiectare circuite, electronica aplicată și embedded/auto."
+    "reason": "Proiectare hardware electronică auto cu validare și testare, potrivire directă pe competențe."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer",
@@ -24,14 +24,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "dezvoltare electronica",
-      "hardware"
+      "proiectare hardware",
+      "electronica auto"
     ],
     "matchPercentage": 88,
-    "reason": "Dezvoltare electronică hardware (definire, proiectare, validare, documentare) aliniată cu competențe de electronica și sisteme auto."
+    "reason": "Dezvoltare hardware electronică pentru powertrain auto, potrivire directă pe proiectare și testare."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
@@ -41,14 +41,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
       "testare electronica",
       "masuratori"
     ],
-    "matchPercentage": 82,
-    "reason": "Rol de student pentru suport laborator și testare electronică, potrivit nivelului și competențelor de măsurători și testare."
+    "matchPercentage": 85,
+    "reason": "Working student în testare electronică și analiză de defecte, nivel de stagiu potrivit."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
@@ -59,49 +59,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:59:58Z",
+    "date": "2026-12-08T18:02:04Z",
     "status": "scraped",
     "tags": [
-      "Retele",
-      "Protocoale"
+      "retele de calculatoare",
+      "securitate cibernetica"
     ],
-    "matchPercentage": 74,
-    "reason": "Administrarea rețelelor industriale OT folosește direct cunoștințe de rețele și comunicații, dar rolul este mai degrabă de administrare decât de proiectare."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0",
-    "title": "Tehnician Telecomunicatii",
-    "company": "DIRECT ONE SA",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:25:38Z",
-    "status": "scraped",
-    "tags": [
-      "Telecomunicatii",
-      "Fibra optica"
-    ],
-    "matchPercentage": 66,
-    "reason": "Rol de tehnician telecom cu fibre optice și măsurători, relevant pentru telecomunicații, dar orientat pe execuție de teren și cere 3 ani experiență."
-  },
-  {
-    "url": "https://jobs.borgdesign.ro/#pos_7",
-    "title": "Junior Developer AI",
-    "company": "BORG DESIGN SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:41:30.104Z",
-    "status": "scraped",
-    "tags": [
-      "programare",
-      "inginerie software"
-    ],
-    "matchPercentage": 60,
-    "reason": "Dezvoltare software junior cu programare si tehnologii web, dar stack .NET/C# doar partial acoperit de competentele ETTI."
+    "matchPercentage": 70,
+    "reason": "Administrare retele industriale Ethernet/fibra si securitate OT se potriveste direct domeniului de retele, la nivel mid."
   }
 ]
