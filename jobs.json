@@ -7,14 +7,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
       "proiectare hardware",
       "electronica auto"
     ],
-    "matchPercentage": 92,
-    "reason": "Proiectare hardware electronic pentru automotive powertrain, potrivire directă pe hardware și electronica auto."
+    "matchPercentage": 90,
+    "reason": "Proiectare hardware electronic pentru automotive, potrivire directa cu proiectarea de circuite si electronica auto."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161446909-electronics-development-engineer",
@@ -24,14 +24,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
       "proiectare hardware",
       "electronica auto"
     ],
-    "matchPercentage": 90,
-    "reason": "Dezvoltare hardware electronic automotive, aliniat cu proiectarea de circuite și electronica auto."
+    "matchPercentage": 88,
+    "reason": "Dezvoltare electronica pentru automotive, aliniata cu proiectarea si validarea de hardware."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
@@ -41,14 +41,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "masuratori electronice",
-      "testare"
+      "testare electronica",
+      "masuratori"
     ],
     "matchPercentage": 85,
-    "reason": "Student laboratory support pentru testare electronică, potrivit pentru simulare, măsurători și testare."
+    "reason": "Working student pentru testare si analiza electronica, potrivit nivelului si competentelor de masuratori."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
@@ -59,84 +59,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:32:23Z",
+    "date": "2026-12-10T22:21:12Z",
     "status": "scraped",
     "tags": [
       "retele de calculatoare",
       "securitate cibernetica"
     ],
-    "matchPercentage": 70,
-    "reason": "Administrare retele industriale/OT, se potriveste cu retelele de calculatoare si securitatea."
+    "matchPercentage": 62,
+    "reason": "Administrare retele Ethernet industriale, fibra si securitate OT, se potriveste partial cu competentele de retele si securitate."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
-    "title": "Inginer Proiectant Instalatii Secundare",
-    "company": "ELECTROGRUP SA",
+    "url": "https://www.artsoft-consult.ro/contact/internship-cv",
+    "title": "Internship",
+    "company": "ARTSOFT CONSULT SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:14:00Z",
+    "date": "2026-12-10T22:16:20.007Z",
     "status": "scraped",
     "tags": [
-      "reglare si control",
-      "achizitii de date"
-    ],
-    "matchPercentage": 62,
-    "reason": "Instalații secundare cu scheme de protecție/comandă, relee și SCADA, potrivire parțială pe automatizare și control."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
-    "title": "Inginer Proiectant Instalatii Secundare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "reglare si control",
-      "achizitii de date"
-    ],
-    "matchPercentage": 62,
-    "reason": "Instalații secundare cu scheme de protecție/comandă, relee și SCADA, potrivire parțială pe automatizare și control."
-  },
-  {
-    "url": "https://apply.workable.com/j/59CDC31EC7",
-    "title": "Full Stack Developer (Rust, React &amp; Node.js)",
-    "company": "SEDONA DIGITAL S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:15:51.209Z",
-    "status": "scraped",
-    "tags": [
-      "tehnologii web",
-      "programare"
+      "programare",
+      "inginerie software"
     ],
     "matchPercentage": 60,
-    "reason": "Dezvoltare software web, partial relevanta prin competentele de programare si tehnologii web."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0",
-    "title": "Tehnician Telecomunicatii",
-    "company": "DIRECT ONE SA",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T19:56:51Z",
-    "status": "scraped",
-    "tags": [
-      "telecomunicatii",
-      "masuratori"
-    ],
-    "matchPercentage": 60,
-    "reason": "Tehnician telecomunicatii cu testare fibra optica, partial relevant, dar cere 3 ani experienta."
+    "reason": "Internship la firma de software, nivel potrivit si competente de programare aplicabile, dar fara detalii concrete de rol."
   }
 ]
